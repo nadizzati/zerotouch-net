@@ -1,10 +1,6 @@
 # zerotouch-net
 
-Zero-touch provisioning (ZTP) for campus and lab networks, built and demonstrated entirely as a simulation.
-
 A new device that joins the network is discovered through DHCP, identified from its MAC address or DHCP vendor class, and configured according to its role (switch, access point or router) without manual intervention. Configuration and inventory are stored in Git, which acts as the single source of truth.
-
-This project was developed as part of an application to the Taiwan Experience Education Program (TEEP).
 
 ## Status
 
